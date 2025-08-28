@@ -1,0 +1,303 @@
+*{
+    margin:0;
+    padding: 0;
+    font-family: Archivo;
+}
+body{
+    font-family: "Josefin Sans", sans-serif;
+    background-color: #F2F2F2;
+}
+.decore{
+    width: 100%;
+    border-bottom: 1px solid #4f4f4f;
+}
+/* ----------------------------------header-------------------------------------- */
+.header{
+    background: url(images/bg.png);
+    background-position: 100%;
+    background-size: cover;
+    height: 700px;
+}
+.header ul{
+    color: white;
+    font-size: 15px;
+
+}
+.header ul li{
+    list-style: none;
+    display: inline-block;
+    padding: 10px;
+    margin-top: 20px;
+}
+ul li:first-child{
+    margin-left:70px;
+    margin-right:320px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+ul li:last-child {
+     margin-left: 350px;
+     font-weight: bolder;
+}
+
+.about{
+
+    background-color: #F2F2F2;
+    height: 300px;
+}
+.caption{
+    width:40%;
+    float: left;
+    background-color: #F2F2F2;
+    font-size: 27px;
+    margin-left: 80px;
+    margin-top: 80px;
+    line-height: 35px;
+}
+.logo{
+ width: 45%;
+ float: right;
+}
+.about button{
+    margin: 15px 0px;
+    padding: 10px 15px;
+    border-radius: 40px;
+    cursor: pointer;
+    display: block;
+}
+/* ----------------------------------work-------------------------------------- */
+
+.work{
+
+    margin: 60px;
+}
+.workOne{
+    float: left;
+    width: 33%;
+    margin:80px auto;
+}
+.work img{
+    width: 90%;
+    height: 400px;
+}
+.workOne h4{
+    margin: 20px 0;
+}
+.workOne p{
+    margin: 20px 0;
+    width: 80%;
+    color: #4f4f4f;
+    font-size: 14px;
+}
+/* ----------------------------------subject-------------------------------------- */
+
+.subject{
+    margin: 80px;
+}
+.subject h1{
+    line-height: 33px;
+}
+/* ----------------------------------slider-------------------------------------- */
+
+.slider{
+    margin: 60px;
+}
+/* ----------------------------------think-------------------------------------- */
+
+.think{
+    clear: both;
+    margin: 60px;
+}
+.thinkOne{
+    float: left;
+    width: 30%;
+    padding: 10px;
+    margin-bottom: 100px;
+}
+.thinkOne h2{
+    margin: 30px 0;
+}
+.clear{
+    clear: both;
+}
+/* -----------------------------basic------------------------------- */
+.basic-wrapper{
+    position: relative;
+}
+.basic-image{
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: 92%;
+    z-index: 5555;
+    width: 60%;
+    text-align: center;
+}
+.basic-image img{
+    height: 100%;
+    width: 60%;
+}
+.basic{
+    margin: 60px;
+    position: relative;
+
+}
+.basic h2{
+    padding: 0px 40px;
+    font-size: 70px;
+    font-weight: bold;
+}
+.layer-N-one{
+}
+.layer-one{
+    float: left;
+}
+.layer-one-image{
+    text-align: end;
+}
+.layer-N-two{
+    background-color: #272624;
+    position: relative;
+    right:0 ;
+    top: -35px;
+    color: #F9CDCC;
+    overflow: hidden;
+    box-shadow: #272624 0px 8px 24px;
+}
+.layer-N-two span{
+    width: 50px;
+    height: 50px;
+    display: inline-block;
+    background-color: #F9CDCC;
+    border-radius: 50%;
+}
+.layer-N-two button{
+    display: block;
+    background-color: transparent;
+    border: 1px solid #F9CDCC;
+    color: #F9CDCC;
+    border-radius: 20px;
+    padding: 10px 30px;
+    margin-left: 40px;
+    position: relative;
+    bottom: -5px;
+
+}
+.layer-N-three{
+    background-color: #272624;
+    position: relative;
+    right:0 ;
+    top: -55px;
+    color: #F9CDCC;
+    z-index: -1;
+    overflow: hidden;
+}
+.layer-N-three span{
+    width: 50px;
+    height: 50px;
+    display: inline-block;
+    background-color: #F9CDCC;
+    border-radius: 50%;
+}
+.layer-N-three p{
+    margin-left: 40px;
+}
+.layer-N-three button{
+    display: block;
+    background-color: transparent;
+    border: 1px solid #F9CDCC;
+    color: #F9CDCC;
+    border-radius: 20px;
+    padding: 10px 30px;
+    margin-left: 40px;
+    position: relative;
+    bottom: -5px;
+
+}
+/* -----------------------------bledge elements------------------------------- */
+.bledge {
+    width: 90%;
+    margin: auto;
+    font-family: Arial, sans-serif;
+}
+
+.bledgeElement {
+    width: 100%;
+    overflow: hidden;
+    padding: 20px 0;
+    border-bottom: 1px solid #ccc;
+    position: relative;
+}
+
+.bledgeImg {
+    float: left;
+    width: 30%;
+    margin-right: 20px;
+}
+
+.bledgeImg img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.bledgecaption {
+    float: left;
+    width: 60%;
+}
+
+.bledgecaption h1 {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0 0 10px;
+    color: #000;
+}
+
+.meta {
+    font-size: 14px;
+    color: #555;
+}
+
+.meta .category {
+    font-weight: bold;
+    margin-right: 10px;
+    text-transform: uppercase;
+}
+
+.arrow {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 22px;
+    font-weight: bold;
+    color: #000;
+}
+
+/* -------------------------------------footer--------------------------------------- */
+.footer {
+   background-color:#000;
+   color:#fff;
+   height:200px;
+   padding:60px;
+}
+.footer-One{
+    float:left;
+}
+.footer-Two{
+    text-align:end;
+    margin-right:100px;
+}
+.footer-One h3{
+    margin-top:140px;
+}
+.footer-Two p{
+    margin-top:120px;
+    word-spacing:50px;
+}
+.footer-Two span{
+    text-decoration:underline;
+    font-weight:bold;
+    font-size:23px;
+}
